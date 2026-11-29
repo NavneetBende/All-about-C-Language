@@ -4010,41 +4010,54 @@ Structure of C Programming
 
 Application of  C language
 It is used in writing embedded software.
-It is used for creating system application,
+It is used for creating system applications,
 Database system
 Operating system
 Compilers and assemblers
 Interpreters
 The core parts of UNIX,WINDOWS are written using the C language.
-It is used to create graphical application.
+It is used to create graphical applications.
 It is used in network drivers.
 Used in text editors.
 Advantages
- It is case sensitive.
-It is highly portable language.
-Programs written in c language efficient and fast.
+ It is case-sensitive.
+It is a highly portable language.
+Programs written in the C language are efficient and fast.
 It is easy to understand.  
-C language is procedure oriented language.
+C language is a procedure-oriented language.
 Disadvantages
-It does not have any concept of destructor and constructor.
-C++ is developed because C does not have concept of oops.
+It does not have any concept of destructors and constructors.
+C++ was developed because C does not have the concept of oops.
 Lack of exception handling.
-It does not have concept of namespace.
+It does not have the concept of namespaces.
 
 Introduction of C
 
-C is procedural and high level structured oriented programming language.C is used for general-purpose programming.
-it was developed by Dennis Ritchie in between 1969 and 1973.
+C is a procedural and high-level, structured-oriented programming language.C is used for general-purpose programming.
+It was developed by Dennis Ritchie between 1969 and 1973.
 It is simple and flexible.
 
 Note
 
-C was invented to write everything from operating system like Oracle database,Git and more.
-We can say that, C is a base for the programming .if you know about “C” language ,you can easily get the knowledge of other programming languages uses the concept of C.
+C was invented to write everything from operating systems to databases like Oracle, Git, and more.
+We can say that C is a base for programming. 
+If you know about “C” language ,you can easily get the knowledge of other programming languages uses the concept of C.
 
 Some facts about “C”
 
-C was developed by Dennis Ritchie in between 1969 and 1973.
-American National Standards Institute (ANSI) had organized the C language in 1988.
-C was invented to write from operating system.
-Linux,Oracle database,PHP are written in C.
+C was developed by Dennis Ritchie between 1969 and 1973.
+American National Standards Institute (ANSI) organised the C language in 1988.
+C was invented to write operating systems.
+Linux, Oracle Database, and PHP are written in C.
+
+Application of  C language
+
+It is used in writing embedded software.
+It is used for creating system applications,
+Database system
+Operating system
+Compilers and assemblers
+Interpreters
+It is used to create graphical applications.
+It is used in network drivers.
+Used in text editors.
