@@ -4065,8 +4065,15 @@ Used in text editors.
 
 Advantages
 
- It is case sensitive.
-It is highly portable language.
-Programs written in c language efficient and fast.
+ It is case-sensitive.
+It is a highly portable language.
+Programs written in the C language are efficient and fast.
 It is easy to understand.  
-C language is procedure oriented language.
+C language is a procedure-oriented language.
+
+Disadvantages
+
+It does not have any concept of destructors and constructors.
+C++ was developed because C does not have the concept of oops.
+Lack of exception handling.
+It does not have the concept of namespaces.
