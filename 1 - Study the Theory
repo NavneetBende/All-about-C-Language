@@ -4128,3 +4128,10 @@ return PI * r * r;
 }
 Output
 Area: 78.54
+
+Structure of a C program
+
+It is necessary to be aware of the proper structure flow of the programming language you are writing code in. 
+Not following the proper structure of a program may lead to errors. 
+Structure of a language gives a basic idea of the order of sections in a program. 
+Here we will discuss the different sections of structure.
