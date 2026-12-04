@@ -1,6 +1,6 @@
 Basics of C
 
-Here we will learn about the structure of the C language and the syntax in order to construct a feasible code. 
+Here we will learn about the structure of the C language and the syntax in order to construct feasible code. 
 These are important topics, and you need to be thorough in these topics before you move further.
 
 C++ vs C
@@ -4135,3 +4135,14 @@ It is necessary to be aware of the proper structure flow of the programming lang
 Not following the proper structure of a program may lead to errors. 
 Structure of a language gives a basic idea of the order of sections in a program. 
 Here we will discuss the different sections of structure.
+
+Basic Structure of a C Program
+
+Basic Structure of a C Program. 
+A C program has the following entities that define the structure of the program –
+
+Preprocessor commands
+Functions
+Variables
+Statements and Expressions
+Comments
