@@ -4169,3 +4169,7 @@ float area(float r)
 //example of statements & Expression
 return PI * r * r;
 }
+
+Output
+
+Area: 78.54
