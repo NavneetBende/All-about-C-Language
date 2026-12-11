@@ -4273,7 +4273,7 @@ your entered float value = 4.400000
 
 enter a double value 45.89
 
-Your entered ndouble value = 45.890000
+Your entered double value = 45.890000
 Here we have used %d,%f,%lf and %c  formate inside the scanf() function to take int, float, double and character input respectively from user. when user input integer value, it stored in the testInterger variable.
 
 Notice that we have used &testInteger inside scanf(). 
@@ -4282,4 +4282,11 @@ This is because &testInteger gets the address of testInteger, and the value ente
 Standard input and output functions
 
 C programming language libraries that allow input and output in a program. 
-The stdio.h or Standard input-output library in C that has a method for input and output.
+The stdio.h, or Standard Input/Output library in C, provides methods for input and output.
+
+Input
+
+When we talk about input, it means feeding some data into a program. 
+An input can be given in the form of the command line. 
+C programming has a set of built-in functions to read the given input and feed it to the program as per requirement. 
+scanf() is a function which is used to take input.
