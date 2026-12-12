@@ -4290,3 +4290,11 @@ When we talk about input, it means feeding some data into a program.
 An input can be given in the form of the command line. 
 C programming has a set of built-in functions to read the given input and feed it to the program as per requirement. 
 scanf() is a function which is used to take input.
+
+
+Output
+
+When we talk about output, it means displaying something on the screen. 
+The data we want to print on the screen is printed as it is. 
+C programming has a set of built-in functions to output data on the computer screen. 
+printf() is a function which is used for output.
