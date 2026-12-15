@@ -4325,3 +4325,12 @@ As we see, printf() is an output function in C. This function sends formatted ou
 To use printf() in our program, we need to include stdio.h header file using the #include statement. 
 
 The return 0; statement inside the main() function is the Exit status of the program.
+
+Example
+
+#include<stdio.h>
+int main()
+{
+    printf("learn C programming from Prepinsta");
+    return 0;
+}
