@@ -4334,3 +4334,9 @@ int main()
     printf("learn C programming from Prepinsta");
     return 0;
 }
+
+
+C input
+
+As we see, scanf() is an input function in C; this function is used to take input from the user. 
+The scanf() function reads formatted input from the standard input, such as the keyboard.
