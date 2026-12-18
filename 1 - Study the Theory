@@ -4367,3 +4367,26 @@ scanf (b % lf b, &testDouble);
 printf (b \ nyour entered ndouble value = %lf b, testDouble);
 return 0;
 }
+
+Output
+
+enter a character value g
+
+your entered char value = g
+
+enter an Integer value 45
+
+your entered integer value = 45 enter a float value 4.4
+
+your entered float value = 4.400000
+
+enter a double value 45.89
+
+your entered ndouble value = 45.890000
+
+
+Here we have used %d,%f,%lf and %c  formats inside the scanf() function to take int, float, double and character input respectively from user. 
+When the user inputs an integer value, it is stored in the testInteger variable.
+
+Notice that we have used &testInteger inside scanf(). 
+This is because &testInteger gives the address of testInteger, and the value entered by the user is stored in that address.
