@@ -4445,3 +4445,14 @@ Difference between interpreter and compiler
 While humans can only read/write in complex languages and hence the program written by a programmer 
 is also in higher level language which also can only be read by a human, the computer deals in a more simple 
 binary language which only includes 1’s and 0’s.
+
+Compiler
+
+Goes through the entire program and translates it as a whole in a single run.
+It  takes more time to analyse the source code but the overall execution time is faster.
+Generates intermediate object code which  requires linking, hence requires more memory.
+It generates the error message only after scanning the whole program. Therefore debugging is relatively hard.
+It generates the intermediate code.
+Programming language like C, C++ use compilers.
+Compiler and Interpreter both are language translators and both converts the high level language into machine code 
+but there are some differences in between compiler and interpreter.
