@@ -4553,3 +4553,8 @@ It is faster and portable.
 In static linking there are less chances to error and No chances to failure.
 Loader
 A loader is a program that loads the machine codes of a program into the system memory.  \It is part of the OS of the computer that is responsible for loading the program. It is the bare beginning of the execution of a program. Loading a program involves reading the contents of an executable file into memory. Only after the program is loaded on operating system starts the program by passing control to the loaded program code. All the OS that supports loading have loader and many have loaders permanently in their memory.
+
+
+Basics of C
+
+Translators like compilers, interpreters and assemblers are needed to translate programs written in high-level languages into the machine code that a computer understands. A computer program is a set of instructions for the computer to perform a certain task. Most programs are written in high level languages or assembly language.
