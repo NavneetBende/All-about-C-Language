@@ -4558,3 +4558,9 @@ A loader is a program that loads the machine codes of a program into the system 
 Basics of C
 
 Translators like compilers, interpreters and assemblers are needed to translate programs written in high-level languages into the machine code that a computer understands. A computer program is a set of instructions for the computer to perform a certain task. Most programs are written in high level languages or assembly language.
+
+Assembler
+
+In computer science, an assembler is a program that converts the assembly language into machine code.
+
+The output of an assembler is called an object file, which contains a combination of machine instructions as well as the data required to place these instructions in memory
