@@ -4564,3 +4564,8 @@ Assembler
 In computer science, an assembler is a program that converts the assembly language into machine code.
 
 The output of an assembler is called an object file, which contains a combination of machine instructions as well as the data required to place these instructions in memory
+
+
+Assembly Language
+
+It is a low-level programming language in which there is a very strong correspondence between the instructions in the language and the computer's hardware's machine code instructions
