@@ -4586,3 +4586,20 @@ But this makes its operating time a little slower
 It is platform-dependent
 It helps to detect errors and get them displayed after reading the entire code by the compiler.
 In other words, we can say that “Compilers turn the high-level language into binary language or machine code only once”; it is known as a compiler.
+
+Interpreter
+
+An interpreter is also a program like a compiler that converts assembly language into Machine Code
+But an interpreter goes through one line of code at a time and executes it and then goes on to the next line of the code and then the next and keeps going on until there is an error in the line or the code has completed.
+It is 5 to 25 times faster than a compiler but it stops at the line where error occurs and then again if the next line has an error too.
+Where as a compiler gives all the errors in the code at once.
+Also, a compiler saves the machine codes for future use permanently but an interpreter doesn’t, but an interpreter occupies less memory.
+
+Interpreter is differ from compiler such as,
+Interpreter is faster than compiler.
+It contains less memory.
+Interpreter executes the instructions in to source programming language.
+There are several types of interpreter:
+Syntax-directed interpreter
+Threaded interpreter
+Bytecode interpreter
